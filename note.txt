@@ -1,0 +1,7 @@
+pip install flask pyodbc pandas openpyxl pyinstaller
+
+pyinstaller --onefile --noconsole app.py
+
+--onefile: Gom tất cả thành 1 file duy nhất.
+
+--noconsole: Không hiện cửa sổ đen CMD khi chạy (nếu bạn thích hiện để debug thì bỏ tùy chọn này).
